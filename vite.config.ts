@@ -1,3 +1,7 @@
 import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
-export default defineConfig({plugins:[react()]});
+import vinext from "vinext";
+import { cloudflare } from "@cloudflare/vite-plugin";
+export default defineConfig({plugins:[
+  vinext(),
+  cloudflare(),
+]});

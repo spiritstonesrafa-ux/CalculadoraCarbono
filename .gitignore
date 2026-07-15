@@ -5,3 +5,7 @@ dist
 *.local
 work/
 outputs/
+.vinext/
+.wrangler/
+.npm-cache/
+*.tsbuildinfo
