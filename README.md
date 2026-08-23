@@ -11,7 +11,7 @@
 
 **Simulador interativo e responsivo para cálculo, comparação multimodal e auditoria de pegada de carbono ($CO_2$) em deslocamentos e viagens urbanas ou aéreas.**
 
-[📑 Reportar Bug / Sugestão](https://github.com/spiritstonesrafa-ux/CalculadoraCarbono/issues)
+[🚀 Acessar Aplicação Online](https://ecotrip-sustentavel.spiritstonesrafa.chatgpt.site) • [📑 Reportar Bug / Sugestão](https://github.com/spiritstonesrafa-ux/CalculadoraCarbono/issues)
 
 </div>
 
