@@ -56,7 +56,7 @@ Construído com **React 19 + TypeScript + Vite/Vinext**:
 ```text
 .
 ├── .github/workflows/
-│   └── ci.yml                 # Pipeline de CI (Vitest automatizado em Node 18, 20, 22)
+│   └── ci.yml                 # Pipeline de CI (Vitest automatizado em Node 20, 22)
 ├── src/
 │   ├── components/            # Componentes React modularizados
 │   │   ├── Calculator.tsx     # Formulário de entrada com Zod e Hook Form
